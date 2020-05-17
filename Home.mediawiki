@@ -182,3 +182,42 @@
  }
 
 
+==查询消息列表 /msgLast get请求==
+请求参数 
+{| class="wikitable"
+|参数||类型||是否可选||备注
+|-
+ 
+|uid||string||必选|| 自己的用户id
+
+|-
+|}
+
+响应参数
+{| class="wikitable"
+|参数||类型||备注
+|-
+|mixId||string|| 会话id
+|-
+|from||int|| 自己的用户id
+
+|-
+|to||int|| 对方的用户id
+|-
+ 
+|profile||string|| 消息摘要，用于列表页显示
+|-
+|}
+例：
+ {
+  "code" : 200,
+  "message" : "操作成功",
+  "data" : [ {
+    "mixId" : "68982722429",
+    "from" : 185663,
+    "to" : 185773,
+    "messageId" : "purple40c3f346",
+    "created" : 1589686170380,
+    "profile" : "xx"
+  } ]
+ }
