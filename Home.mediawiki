@@ -18,45 +18,7 @@
 |-
 |}
 
-返回参数：{"text":"更新成功","statusCode":200}
-
-==加入黑名单/addBlack put请求==
-请求参数 
-{| class="wikitable"
-|参数||类型||是否可选||备注
-|-
-
-|owner_id||string||必选||用户id
-
-|-
-
-|user_id||string||必选|| 被拉黑的用户id
-
-|-
-
-
-|}
-
-返回参数：
-{| class="wikitable"
-|参数||类型||是否可选||备注
-|-
-
-|messageId||string|| 可选 || 不填查询对话框最后20条,填了查询此message Id之前的20条
-|-
-
-|from||string||必选|| 自己的用户id
-
-|-
-|to||string||必选|| 对方的用户id
-
-|-
-|}
-
-返回参数：{"text":"更新成功","statusCode":200}
-
-==加入黑名单/addBlack put请求==
-请求参数 
+返回参数 
 {| class="wikitable"
 |参数||类型||备注
 |-
