@@ -224,7 +224,7 @@
 
 == 创建用户 /createUser POST请求==
 请求参数 
-{| class="wikitable"
+ {| class="wikitable"
 |参数||类型||是否可选||备注
 |-
  
@@ -237,14 +237,14 @@
 
 |}
 响应
-{
+ {
     "code": 200, 
     "message": "请求成功",
     "data": null
-}
+ }
 
-{
+ {
     "code": 400,
     "message": "用户已经存在",
     "data": null
-}
+ }
