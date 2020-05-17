@@ -224,7 +224,7 @@
 
 == 创建用户 /createUser POST请求==
 请求参数 
- {| class="wikitable"
+{| class="wikitable"
 |参数||类型||是否可选||备注
 |-
  
@@ -234,7 +234,6 @@
 |-
 |name||string||可选|| 用户名
 |-
-
 |}
 响应
  {
