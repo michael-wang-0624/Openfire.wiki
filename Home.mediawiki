@@ -1,0 +1,42 @@
+ == 接口地址 ==
+
+=== 测试环境：218.22.27.159：8082===
+  
+
+==设置禁言/anexcuse post请求==
+请求参数 
+{| class="wikitable"
+|参数||类型||是否可选||备注
+|-
+
+|isexcuse||string||必选|| 禁言：1；不禁言：0
+
+|-
+
+|roomID||string||必选|| 房间id
+
+|-
+
+|}
+
+返回参数：{"text":"更新成功","statusCode":200}
+
+==加入黑名单/addBlack put请求==
+请求参数 
+{| class="wikitable"
+|参数||类型||是否可选||备注
+|-
+
+|owner_id||string||必选||用户id
+
+|-
+
+|user_id||string||必选|| 被拉黑的用户id
+
+|-
+
+
+|}
+
+返回参数：{"text":"更新成功","statusCode":200}
+
