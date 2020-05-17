@@ -1,22 +1,23 @@
- == 接口地址 ==
+== 接口地址 ==
 
 === 测试环境：218.22.27.159：8082===
   
 
-==设置禁言/anexcuse post请求==
+==查询历史 /history get请求==
 请求参数 
 {| class="wikitable"
 |参数||类型||是否可选||备注
 |-
 
-|isexcuse||string||必选|| 禁言：1；不禁言：0
-
+|messageId||string|| 可选 || 不填查询对话框最后20条,填了查询此message Id之前的20条
 |-
 
-|roomID||string||必选|| 房间id
+|from||string||必选|| 自己的用户id
 
 |-
+|to||string||必选|| 对方的用户id
 
+|-
 |}
 
 返回参数：{"text":"更新成功","statusCode":200}
@@ -38,5 +39,186 @@
 
 |}
 
+返回参数：
+{| class="wikitable"
+|参数||类型||是否可选||备注
+|-
+
+|messageId||string|| 可选 || 不填查询对话框最后20条,填了查询此message Id之前的20条
+|-
+
+|from||string||必选|| 自己的用户id
+
+|-
+|to||string||必选|| 对方的用户id
+
+|-
+|}
+
 返回参数：{"text":"更新成功","statusCode":200}
+
+==加入黑名单/addBlack put请求==
+请求参数 
+{| class="wikitable"
+|参数||类型||备注
+|-
+
+|messageId||string|| 消息id
+|-
+
+|from||int|| 发送人id
+|-
+
+|to||int|| 消息接收人id
+|-
+
+|mixId||string||  会话id
+|-
+|mediaType||string||  消息类型 text :文本，picture：图片，audio 语音，file：文件，video：视频
+|-
+
+|body||string||  内容
+|-
+
+|link||string||  url访问地址
+|-
+
+|fileName||string|| 文件名
+|-
+
+|created||long|| 创建时间
+|-
+
+|data||string|| 视频第一帧
+|-
+
+|}
+
+实例：
+{
+  "code" : 200,
+  "message" : "操作成功",
+  "data" : [ {
+    "messageId" : "purple1209c49e",
+    "from" : 185663,
+    "to" : 185773,
+    "mixId" : "68982722429",
+    "mediaType" : "text",
+    "body" : "2",
+    "link" : "",
+    "fileName" : "",
+    "len" : 0,
+    "created" : 1589685300500,
+    "data" : ""
+  }, {
+    "messageId" : "purple1209c49f",
+    "from" : 185663,
+    "to" : 185773,
+    "mixId" : "68982722429",
+    "mediaType" : "text",
+    "body" : "3",
+    "link" : "",
+    "fileName" : "",
+    "len" : 0,
+    "created" : 1589685300980,
+    "data" : ""
+  }, {
+    "messageId" : "purple1209c4a0",
+    "from" : 185663,
+    "to" : 185773,
+    "mixId" : "68982722429",
+    "mediaType" : "text",
+    "body" : "4",
+    "link" : "",
+    "fileName" : "",
+    "len" : 0,
+    "created" : 1589685301891,
+    "data" : ""
+  }, {
+    "messageId" : "purple1209c4a1",
+    "from" : 185663,
+    "to" : 185773,
+    "mixId" : "68982722429",
+    "mediaType" : "text",
+    "body" : "5",
+    "link" : "",
+    "fileName" : "",
+    "len" : 0,
+    "created" : 1589685302340,
+    "data" : ""
+  }, {
+    "messageId" : "purple1209c4a2",
+    "from" : 185663,
+    "to" : 185773,
+    "mixId" : "68982722429",
+    "mediaType" : "text",
+    "body" : "6",
+    "link" : "",
+    "fileName" : "",
+    "len" : 0,
+    "created" : 1589685302836,
+    "data" : ""
+  }, {
+    "messageId" : "purple1209c4a3",
+    "from" : 185663,
+    "to" : 185773,
+    "mixId" : "68982722429",
+    "mediaType" : "text",
+    "body" : "7",
+    "link" : "",
+    "fileName" : "",
+    "len" : 0,
+    "created" : 1589685303326,
+    "data" : ""
+  }, {
+    "messageId" : "purple1209c4a4",
+    "from" : 185663,
+    "to" : 185773,
+    "mixId" : "68982722429",
+    "mediaType" : "text",
+    "body" : "8",
+    "link" : "",
+    "fileName" : "",
+    "len" : 0,
+    "created" : 1589685303868,
+    "data" : ""
+  }, {
+    "messageId" : "purple1209c4a5",
+    "from" : 185663,
+    "to" : 185773,
+    "mixId" : "68982722429",
+    "mediaType" : "text",
+    "body" : "9",
+    "link" : "",
+    "fileName" : "",
+    "len" : 0,
+    "created" : 1589685304404,
+    "data" : ""
+  }, {
+    "messageId" : "purple1209c4a6",
+    "from" : 185663,
+    "to" : 185773,
+    "mixId" : "68982722429",
+    "mediaType" : "text",
+    "body" : "10",
+    "link" : "",
+    "fileName" : "",
+    "len" : 0,
+    "created" : 1589685306348,
+    "data" : ""
+  }, {
+    "messageId" : "purple1209c4a7",
+    "from" : 185663,
+    "to" : 185773,
+    "mixId" : "68982722429",
+    "mediaType" : "text",
+    "body" : "1",
+    "link" : "",
+    "fileName" : "",
+    "len" : 0,
+    "created" : 1589685306876,
+    "data" : ""
+  } ]
+}
+
 
