@@ -16,6 +16,7 @@
 |-
 |}
 
+
 返回参数 
 {| class="wikitable"
 |参数||类型||备注
@@ -247,3 +248,11 @@
     "message": "用户已经存在",
     "data": null
  }
+
+== 消息节点定义==
+<media> 消息类型，普通文本不传，其他参考值picture：图片，audio 语音，file：文件，video：视频 </media>
+<link>文件或图片的访问地址</link>
+<data xmlns="urn:xmpp:bob">视频第一帧地址</data>
+<len>文件大小，kb</len>
+<filename>文件名称</filename>
+<sendtime>yyyy-MM-dd HH:mm:ss SSS 格式时间</sendtime>
