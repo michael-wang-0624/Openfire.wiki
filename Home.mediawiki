@@ -50,7 +50,10 @@
 
 |data||string|| 视频第一帧
 |-
-
+|name||string|| 对方昵称
+|-
+|avatar||string|| 对方头像
+|-
 |}
 
 例：
@@ -177,7 +180,9 @@
     "len" : 0,
     "created" : 1589685306876,
     "data" : ""
-  } ]
+  } ],
+    "avatar" : "http://static.bzsns.cn/pic/M00/02/13/CixiMlm7Q1qAcHibAAAclU_tna017.JPEG?w=200&h=200&s=1",
+    "name" : "王胜111"
  }
 
 
@@ -206,6 +211,13 @@
  
 |profile||string|| 消息摘要，用于列表页显示
 |-
+
+|avatar||string|| 头像
+|-
+|unReadCount||int|| 未读数
+|-
+|name||string|| 昵称
+|-
 |}
 例：
  {
@@ -217,7 +229,11 @@
     "to" : 185773,
     "messageId" : "purple40c3f346",
     "created" : 1589686170380,
-    "profile" : "xx"
+    "profile" : "xx",
+    "unReadCount" : 0,
+    "avatar" : "http://static.bzsns.cn/pic/M00/02/13/CixiMlm7Q1qAcHibAAAclU_tna017.JPEG?w=200&h=200&s=1",
+    "name" : "昵称"
+
   } ]
  }
 
@@ -235,6 +251,8 @@
 |-
 |name||string||可选|| 用户名
 |-
+|avatar||string||可选|| 头像
+|-
 |}
 响应
  {
@@ -248,6 +266,59 @@
     "message": "用户已经存在",
     "data": null
  }
+
+
+== 修改昵称 /updateName POST请求==
+请求参数 
+{| class="wikitable"
+|参数||类型||是否可选||备注
+|-
+ 
+|uid||string||必选|| 自己的用户id
+|-
+ 
+|name||string||可选|| 用户名
+|-
+ 
+|}
+响应
+ {
+    "code": 200, 
+    "message": "请求成功",
+    "data": null
+ }
+
+ {
+    "code": 400,
+    "message": "用户不存在",
+    "data": null
+ }
+== 修改头像 /updateAvatarPOST请求==
+请求参数 
+{| class="wikitable"
+|参数||类型||是否可选||备注
+|-
+ 
+|uid||string||必选|| 自己的用户id
+|-
+ 
+|avatar||string||可选|| 头像
+|-
+ 
+|}
+响应
+ {
+    "code": 200, 
+    "message": "请求成功",
+    "data": null
+ }
+
+ {
+    "code": 400,
+    "message": "用户不存在",
+    "data": null
+ }
+
 
 == 消息节点定义==
 <media> 消息类型，普通文本不传，其他参考值picture：图片，audio 语音，file：文件，video：视频 </media>
