@@ -183,7 +183,7 @@
   } ],
     "avatar" : "http://static.bzsns.cn/pic/M00/02/13/CixiMlm7Q1qAcHibAAAclU_tna017.JPEG?w=200&h=200&s=1",
     "name" : "王胜111"
- }
+  }
 
 
 ==查询消息列表 /msgLast get请求==
