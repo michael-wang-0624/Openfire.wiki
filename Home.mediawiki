@@ -319,6 +319,53 @@
     "data": null
  }
 
+== 转移聊天记录 /updateChatting POST请求==
+请求参数 
+{| class="wikitable"
+|参数||类型||是否可选||备注
+|-
+ 
+|uid||string||必选|| 自己的用户id (新客服的id)
+|-
+ 
+|withUid||string||必选 || 原聊天会话的用户id
+|-
+ |updateUid||string||必选 || 原聊天会话的客服id （需要修改的id）
+|-
+|}
+响应
+ {
+    "code": 200, 
+    "message": "请求成功",
+    "data": null
+ }
+
+ 
+== 删除聊天记录 /deleteChatting POST请求==
+请求参数 
+{| class="wikitable"
+|参数||类型||是否可选||备注
+|-
+ 
+|uid||string||必选|| 自己的用户id  （客服id）
+|-
+ 
+|targetUid ||string||必选 || 对方的用户id （用户id）
+|-
+ 
+|}
+响应
+ {
+    "code": 200, 
+    "message": "请求成功",
+    "data": null
+ }
+客服在删除对话框的时候，如果对方在线，对方会收到一条iq消息：
+<iq type="set" id="159144800543552" from="16675@ai"><extendtype>deleteChating</extendtype></iq>
+from 是客服的uid，
+可根据extendtype解析
+
+
 
 == 消息节点定义==
 <media> 消息类型，普通文本不传，其他参考值picture：图片，audio 语音，file：文件，video：视频 </media>
