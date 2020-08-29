@@ -367,7 +367,15 @@
 from 是客服的uid，
 可根据extendtype解析
 
-
+== 消息回执 == 
+发送：
+ <pre>
+   <message type='chat' id='purpledb1378eb' to='165773@ai'><active xmlns='http://jabber.org/protocol/chatstates'/><body>x</body></message>
+ </pre>
+响应：
+ <pre>
+    <message from="ai" to="185773@ai/pidgin"><x xmlns="urn:xmpp:receive">purpledb1378eb</x></message>
+ </pre>
 
 == 消息节点定义==
 <media> 消息类型，普通文本不传，其他参考值picture：图片，audio 语音，file：文件，video：视频 </media>
@@ -376,3 +384,5 @@ from 是客服的uid，
 <len>文件大小，kb</len>
 <filename>文件名称</filename>
 <sendtime>yyyy-MM-dd HH:mm:ss SSS 格式时间</sendtime>
+
+
