@@ -367,7 +367,7 @@
 from 是客服的uid，
 可根据extendtype解析
 
-== 消息回执 == 
+== 消息回执( 发送消息成功，服务器返回响应返回消息id，如果超时30秒无返回，发送消息失败) == 
 发送：
  <pre>
    <message type='chat' id='purpledb1378eb' to='165773@ai'><active xmlns='http://jabber.org/protocol/chatstates'/><body>x</body></message>
