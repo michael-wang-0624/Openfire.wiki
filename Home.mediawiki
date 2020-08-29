@@ -390,20 +390,20 @@ from 是客服的uid，
 == 消息回执( 发送消息成功，服务器返回响应返回消息id，如果超时30秒无返回，发送消息失败) == 
 
  <pre>
-   例如发送消息：
-   <message type='chat' id='purpledb1378eb' to='165773@ai'> <body>x</body></message>
+  
+    send:<message type='chat' id='purpledb1378eb' to='165773@ai'> <body>x</body></message>
  
- 响应：
  
-    <message from="ai" to="185773@ai/pidgin"><x xmlns="urn:xmpp:receive">purpledb1378eb</x></message>
+ 
+    receive :<message from="ai" to="185773@ai/pidgin"><x xmlns="urn:xmpp:receive">purpledb1378eb</x></message>
  </pre>
 
 == 消息节点定义==
-\\ <media> 消息类型，普通文本不传，其他参考值picture：图片，audio 语音，file：文件，video：视频 </media>
-\\ <link>文件或图片的访问地址</link>
-\\ <data xmlns="urn:xmpp:bob">视频第一帧地址</data>
- \\<len>文件大小，kb</len>
-\\ <filename>文件名称</filename>
-\\ <sendtime>yyyy-MM-dd HH:mm:ss SSS 格式时间</sendtime>
+* <media> 消息类型，普通文本不传，其他参考值picture：图片，audio 语音，file：文件，video：视频 </media>
+*<link>文件或图片的访问地址</link>
+* <data xmlns="urn:xmpp:bob">视频第一帧地址</data>
+*<len>文件大小，kb</len>
+* <filename>文件名称</filename>
+* <sendtime>yyyy-MM-dd HH:mm:ss SSS 格式时间</sendtime>
 
 
