@@ -416,6 +416,25 @@ from 是客服的uid，
     "message": "请求成功",
     "data": null
  }
+==  清聊天框未读消息 /deleteUnReadByMixId POST请求==
+请求参数 
+{| class="wikitable"
+|参数||类型||是否可选||备注
+|-
+ 
+|uid||string||必选|| 自己的用户id   
+|-
+ 
+|mixId||string||必选 || 需要删除的聊天框的mixId
+|-
+ 
+|}
+响应
+ {
+    "code": 200, 
+    "message": "请求成功",
+    "data": null
+ }
 == 消息节点定义==
 * <media> 消息类型，普通文本不传，其他参考值picture：图片，audio 语音，file：文件，video：视频 </media>
 *<link>文件或图片的访问地址</link>
