@@ -382,7 +382,15 @@
  }
 如果对方在线，对方会收到一条iq消息：
 <pre>
-<iq type="set" id="159867965719542" from="185773@ai"><extendtype>retract</extendtype></iq>
+ 
+
+<iq type="set" id="160530761700033"  from="185773@ai">>
+  <query xmlns="retract">
+    <message_id>ddd233</message_id>
+    <extendtype>retract</extendtype>
+  </query>
+</iq>
+
 </pre>
 from 是客服的uid，
 可根据extendtype解析
@@ -392,6 +400,7 @@ from 是客服的uid，
  <pre>
   
     send:<message type='chat' id='purpledb1378eb' to='165773@ai'> <body>x</body></message>
+ 
  
  
  
